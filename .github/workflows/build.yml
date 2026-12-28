@@ -13,9 +13,9 @@ jobs:
         with:
           arch: x86
 
-      - name: Compile DLL
+      - name: Compile DLL (Static)
         run: |
-          cl /LD /O2 /EHsc /Fe:dsp_CarRadio.dll dllmain.cpp user32.lib gdi32.lib comctl32.lib
+          cl /LD /O2 /MT /EHsc /Fe:dsp_CarRadio.dll dllmain.cpp user32.lib gdi32.lib comctl32.lib
 
       - name: Upload DLL
         uses: actions/upload-artifact@v4
