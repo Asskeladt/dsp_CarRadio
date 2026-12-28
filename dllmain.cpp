@@ -249,7 +249,7 @@ void Config(winampDSPModule *this_mod) {
     g_hwndConfig = CreateWindowExA(WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_LAYERED,
         "CarRadioDSPClass", "Car Radio",
         WS_POPUP | WS_VISIBLE,
-        CW_USEDEFAULT, CW_USEDEFAULT, 270, 165,
+        400, 300, 270, 165,
         this_mod->hwndParent, nullptr, g_hInst, nullptr);
 }
 
